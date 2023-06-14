@@ -82,6 +82,6 @@ obs-autopilot の制作中は [Twitch](https://www.twitch.tv/usagiga) で作業�
 
 - Windows 11
 - [JetBrains Rider](https://www.jetbrains.com/rider/)
-- Ubuntu 22.on WSL
+- Ubuntu 22.04 on WSL
     - git の操作用
     - [usagiga/dotfiles](https://github.com/usagiga/dotfiles)
