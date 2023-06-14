@@ -77,3 +77,11 @@ obs-autopilot の制作中は [Twitch](https://www.twitch.tv/usagiga) で作業�
     - https://github.com/obsproject/obs-websocket/blob/master/docs/generated/protocol.md
 - https://github.com/BarRaider/obs-websocket-dotnet
 - https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners
+
+## 開発環境
+
+- Windows 11
+- [JetBrains Rider](https://www.jetbrains.com/rider/)
+- Ubuntu 22.on WSL
+    - git の操作用
+    - [usagiga/dotfiles](https://github.com/usagiga/dotfiles)
