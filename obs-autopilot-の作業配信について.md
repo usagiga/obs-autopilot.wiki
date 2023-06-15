@@ -82,6 +82,7 @@ obs-autopilot の制作中は [Twitch](https://www.twitch.tv/usagiga) で作業�
 ## 開発環境
 
 - Windows 11
+- .NET Framework 4.8.1
 - [JetBrains Rider](https://www.jetbrains.com/rider/)
 - Ubuntu 22.04 on WSL
     - git の操作用
