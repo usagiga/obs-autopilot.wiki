@@ -45,7 +45,7 @@ obs-autopilot の制作中は [Twitch](https://www.twitch.tv/usagiga) で作業�
 
 予定です。
 
-- [ ] 概要説明
+- [x] 概要説明
 - [ ] PoC
     - [obsproject/obs-websocket](https://github.com/obsproject/obs-websocket) でできることや [BarRaider/obs-websocket-dotnet](https://github.com/BarRaider/obs-websocket-dotnet) の動作検証
 - [ ] デザインカンプの作成
