@@ -70,6 +70,7 @@ obs-autopilot の制作中は [Twitch](https://www.twitch.tv/usagiga) で作業�
 
 - https://github.com/usagiga/obs-autopilot
 - PoC https://github.com/usagiga/obs-dotnet-websocket-playground
+- Figma https://www.figma.com/file/XpSZEZ8FXMk8TqDaWxTslA/obs-autopilot?type=design&node-id=0%3A1&t=sOD2eABjORo0oHbd-1
 
 ## 使うライブラリ、要素技術について
 
